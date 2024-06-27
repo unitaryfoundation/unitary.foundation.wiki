@@ -6,12 +6,12 @@ This website is built using [Astro](https://astro.build/). Astro is a powerful, 
 
 To work on the site in a local environment, follow these steps:
 
-1. Install pnpm (https://pnpm.io/installation)
-2. On the command line, while inside the project directory, run `pnpm install`  
-*This will install necessary dependencies*
-3. Create a .env file and give it the following content:  
-*PUBLIC_CLOUDINARY_CLOUD_NAME=dcz4ywuer  
-PUBLIC_CLOUDINARY_UPLOAD_PRESET=o3bwa6xw*
-4. On the command line, while inside the project directory, run `pnpm dev`  
-*This will start the local Astro development server. By default your server will be accessible at http://localhost:3000/ but the output will output where it is.*
+1. Install `pnpm` (https://pnpm.io/installation)
+2. At the root of the directory, run `pnpm install` to install necessary dependencies.
+3. Create a `.env` file with the following content
+```
+PUBLIC_CLOUDINARY_CLOUD_NAME=dcz4ywuer  
+PUBLIC_CLOUDINARY_UPLOAD_PRESET=o3bwa6xw
+```
+4. Run `pnpm dev` to start the local Astro development server.
 5. Make changes, your changes should live reload in the browser

@@ -6,6 +6,7 @@ This website is built using [Astro](https://astro.build/). Astro is a powerful, 
 
 To work on the site in a local environment, follow these steps:
 
+1. Ensure Node.js is installed (https://nodejs.org/en/download)
 1. Install `pnpm` (https://pnpm.io/installation)
 2. At the root of the directory, run `pnpm install` to install necessary dependencies.
 3. Create a `.env` file with the following content

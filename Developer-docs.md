@@ -1,8 +1,8 @@
-## About the Site
+## About the site
 
 This website is built using [Astro](https://astro.build/). Astro is a powerful, but simple, web framework for building fast content sites with added interactivity. Much of the site are static pages where all the content is generated into HTML at build time, however some parts of the site are dynamic, allowing for features such as filtering. These areas are powered by React. Astro has [fantastic docs](https://docs.astro.build/en/getting-started/) should you need to a reference on features it provides, however we will document common change use cases in this wiki.
 
-## Working Locally
+## Working locally
 
 To work on the site in a local environment, follow these steps:
 
